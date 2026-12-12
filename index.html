@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 
 <script type="application/ld+json">
 {
@@ -542,12 +542,15 @@
 </script>
 
 <!-- Снег -->
-<canvas class="snow" id="snow" aria-hidden="true"></canvas>
+<canvas class="snow" id="snow" width="1" height="1" aria-hidden="true" style="position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:70"></canvas>
 <script>
 (function () {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
   var canvas = document.getElementById("snow");
+  // Стили задаём прямо здесь, чтобы холст никогда не растягивал страницу,
+  // даже если браузер взял старый style.css из кэша
+  canvas.style.cssText = "position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:70;display:block";
   var ctx = canvas.getContext("2d");
   var flakes = [], w, h, dpr, running = true;
 
@@ -569,7 +572,10 @@
 
   function resize() {
     dpr = Math.min(window.devicePixelRatio || 1, 2);
-    w = window.innerWidth; h = window.innerHeight;
+    // clientWidth — ширина экрана без учёта масштаба страницы (на iPhone innerWidth может расти)
+    var nw = document.documentElement.clientWidth, nh = window.innerHeight;
+    if (nw === w && Math.abs(nh - h) < 120) return; // на телефоне не пересчитываем при скрытии адресной строки
+    w = nw; h = nh;
     canvas.width = w * dpr; canvas.height = h * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     var n = count();
