@@ -410,15 +410,15 @@ body.menu-open .header {
 
 .hero-facts {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
     margin-top: 56px;
     padding-top: 26px;
     border-top: 1px solid #222;
-    max-width: 600px;
+    max-width: 700px;
 }
 .hero-facts li { display: flex; flex-direction: column; gap: 6px; }
-.hero-facts strong { font-size: 22px; font-weight: 600; color: #fff; letter-spacing: -.01em; }
+.hero-facts strong { font-size: 20px; font-weight: 600; color: #fff; letter-spacing: -.01em; white-space: nowrap; }
 .hero-facts span { font-size: 13px; color: #8a8a8a; line-height: 1.45; }
 
 .hero-visual { position: relative; display: flex; justify-content: center; }
