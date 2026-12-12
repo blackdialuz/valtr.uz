@@ -4,11 +4,37 @@
   <url>
     <loc>https://valtr.uz/</loc>
     <lastmod>2026-12-12</lastmod>
-    <image:image><image:loc>https://valtr.uz/images/modern.jpg</image:loc></image:image>
     <image:image><image:loc>https://valtr.uz/images/motor.jpg</image:loc></image:image>
+    <image:image><image:loc>https://valtr.uz/images/modern.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://valtr.uz/o-kompanii/</loc>
+    <lastmod>2026-12-12</lastmod>
     <image:image><image:loc>https://valtr.uz/images/zanaves.jpg</image:loc></image:image>
+    <image:image><image:loc>https://valtr.uz/images/modern.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://valtr.uz/produkciya/</loc>
+    <lastmod>2026-12-12</lastmod>
     <image:image><image:loc>https://valtr.uz/images/kar.jpg</image:loc></image:image>
     <image:image><image:loc>https://valtr.uz/images/telefon.jpg</image:loc></image:image>
     <image:image><image:loc>https://valtr.uz/images/strong.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://valtr.uz/upravlenie/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://valtr.uz/images/telefon.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://valtr.uz/kak-my-rabotaem/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://valtr.uz/voprosy/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://valtr.uz/kontakty/</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>
