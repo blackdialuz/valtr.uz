@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://valtr.uz/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://valtr.uz/images/modern.jpg</image:loc></image:image>
+    <image:image><image:loc>https://valtr.uz/images/motor.jpg</image:loc></image:image>
+    <image:image><image:loc>https://valtr.uz/images/zanaves.jpg</image:loc></image:image>
+    <image:image><image:loc>https://valtr.uz/images/kar.jpg</image:loc></image:image>
+    <image:image><image:loc>https://valtr.uz/images/telefon.jpg</image:loc></image:image>
+    <image:image><image:loc>https://valtr.uz/images/strong.jpg</image:loc></image:image>
   </url>
-
 </urlset>
