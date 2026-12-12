@@ -1,21 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://valtr.uz/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/"/>
     <image:image><image:loc>https://valtr.uz/images/motor.jpg</image:loc></image:image>
     <image:image><image:loc>https://valtr.uz/images/modern.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://valtr.uz/o-kompanii/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/o-kompanii/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/kompaniya-haqida/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/o-kompanii/"/>
     <image:image><image:loc>https://valtr.uz/images/zanaves.jpg</image:loc></image:image>
     <image:image><image:loc>https://valtr.uz/images/modern.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://valtr.uz/produkciya/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/produkciya/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/mahsulotlar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/produkciya/"/>
     <image:image><image:loc>https://valtr.uz/images/kar.jpg</image:loc></image:image>
     <image:image><image:loc>https://valtr.uz/images/telefon.jpg</image:loc></image:image>
     <image:image><image:loc>https://valtr.uz/images/strong.jpg</image:loc></image:image>
@@ -23,18 +33,87 @@
   <url>
     <loc>https://valtr.uz/upravlenie/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/upravlenie/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/boshqaruv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/upravlenie/"/>
     <image:image><image:loc>https://valtr.uz/images/telefon.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://valtr.uz/kak-my-rabotaem/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/kak-my-rabotaem/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/qanday-ishlaymiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/kak-my-rabotaem/"/>
   </url>
   <url>
     <loc>https://valtr.uz/voprosy/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/voprosy/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/savollar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/voprosy/"/>
   </url>
   <url>
     <loc>https://valtr.uz/kontakty/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/aloqa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/kontakty/"/>
+  </url>
+  <url>
+    <loc>https://valtr.uz/uz/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/"/>
+    <image:image><image:loc>https://valtr.uz/images/motor.jpg</image:loc></image:image>
+    <image:image><image:loc>https://valtr.uz/images/modern.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://valtr.uz/uz/kompaniya-haqida/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/o-kompanii/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/kompaniya-haqida/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/o-kompanii/"/>
+    <image:image><image:loc>https://valtr.uz/images/zanaves.jpg</image:loc></image:image>
+    <image:image><image:loc>https://valtr.uz/images/modern.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://valtr.uz/uz/mahsulotlar/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/produkciya/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/mahsulotlar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/produkciya/"/>
+    <image:image><image:loc>https://valtr.uz/images/kar.jpg</image:loc></image:image>
+    <image:image><image:loc>https://valtr.uz/images/telefon.jpg</image:loc></image:image>
+    <image:image><image:loc>https://valtr.uz/images/strong.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://valtr.uz/uz/boshqaruv/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/upravlenie/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/boshqaruv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/upravlenie/"/>
+    <image:image><image:loc>https://valtr.uz/images/telefon.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://valtr.uz/uz/qanday-ishlaymiz/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/kak-my-rabotaem/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/qanday-ishlaymiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/kak-my-rabotaem/"/>
+  </url>
+  <url>
+    <loc>https://valtr.uz/uz/savollar/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/voprosy/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/savollar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/voprosy/"/>
+  </url>
+  <url>
+    <loc>https://valtr.uz/uz/aloqa/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://valtr.uz/kontakty/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://valtr.uz/uz/aloqa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valtr.uz/kontakty/"/>
   </url>
 </urlset>
