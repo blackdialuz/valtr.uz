@@ -423,10 +423,11 @@ body.menu-open .header {
 
 .hero-visual { position: relative; display: flex; justify-content: center; }
 .hero-visual img {
-    width: min(100%, 580px);
+    width: min(100%, 620px);
     border-radius: 28px;
-    -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
-    mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
+    /* лёгкое растворение только по самому краю — красная дуга и фон картинки остаются видны */
+    -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 78%, transparent 100%);
+    mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 78%, transparent 100%);
     animation: float 7s ease-in-out infinite alternate;
 }
 @keyframes float {
@@ -1114,7 +1115,7 @@ body.menu-open .header {
 
     .hero-inner { grid-template-columns: 1fr; padding: 120px 0 70px; gap: 20px; }
     .hero-visual { order: -1; }
-    .hero-visual img { width: min(78%, 420px); }
+    .hero-visual img { width: min(100%, 480px); }
 
     .about-grid, .control-grid, .faq-grid, .contacts-grid { grid-template-columns: 1fr; gap: 48px; }
     .control-photo { order: 2; }
